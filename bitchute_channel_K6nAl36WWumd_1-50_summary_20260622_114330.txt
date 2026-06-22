@@ -1,0 +1,13 @@
+BitChute Channel Data Export - Range 1-50
+============================================================
+
+Channel: hatawneo siftware  (liitbrary)
+Channel URL: https://www.bitchute.com/channel/K6nAl36WWumd/
+Subscribers: 81
+Total Views: 1442471
+Total Videos Available: 7804
+
+Fetched Range: #1 to #50
+Order: latest
+Videos Fetched: 50
+Exported: 20260622_114330
